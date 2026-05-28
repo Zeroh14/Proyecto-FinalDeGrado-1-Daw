@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Detalles del juego seleccionado en GameVault.">
+    <meta name="keywords" content="GameVault, juegos digitales, detalles, reseñas">
+    
+    <title>Detalles del Juego</title>
+    
+    <link rel="stylesheet" href="css/juegos-fisicos.css">
+    <script src="js/verificar.js"></script>
+</head>
+<body>
+    <header>
+        <h1 id="titulo-juego">GameVault </h1>
+    </header>
+    <nav aria-label="Navegacion Principal">
+        <a href="index.html">Inicio</a>
+        <a href="juegos.html">Juegos </a>
+        <a href="monedas-virtuales.html">Monedas Virtuales</a>
+        <a href="contenido-adicional.html">Contenido Adicional</a>
+    </nav>
+    <section>
+        <!-- Imagen principal del juego -->
+        <img id="imagen-juego" src="Fotos/bat.webp" class="game-img" alt="Imagen del juego Batman: Return to Arkham">
+
+        <div id="descripcion-juego">
+            <!-- Descripción del juego -->
+            <h2>Descripción del Juego</h2>
+            <p>Regresa a Arkham y disfruta con dos de los títulos más aclamados por la crítica: <strong>Batman: Arkham Asylum</strong> y <strong>Batman: Arkham City</strong>, con efectos visuales remasterizados y actualizados.</p>
+            <p><strong>Batman: Return to Arkham</strong> incluye las versiones completas de ambos juegos y todo el contenido adicional publicado anteriormente. Sumérgete en la acción y la historia épica del Caballero Oscuro mientras luchas contra los criminales más notorios de Gotham.</p>
+            
+            <!-- Información adicional del juego -->
+            <h3>Especificaciones</h3>
+            <ul>
+                <li><strong>Fecha de lanzamiento:</strong> 18 de octubre de 2016</li>
+                <li><strong>Género:</strong> Acción, Aventura, Mundo abierto</li>
+                <li><strong>Plataforma:</strong> PlayStation 4, Xbox One, PC</li>
+                <li><strong>Clasificación:</strong> PEGI 16</li>
+            </ul>
+            
+            <!-- Precio y botón de compra -->
+            <div class="precio-y-compra">
+                <h3>Precio:</h3>
+                <p><span id="precio-juego">$25.00</span></p>
+                <a href="formulario-compra.html" class="comprar-btn">Comprar Ahora</a>
+            </div>
+        </div>
+    </section>
+    
+    <section>
+        <h2>Reseñas de Usuarios</h2>
+        <p><strong>Valoración promedio:</strong> <span id="promedio">0.0</span></p>
+        <p><strong>Total de reseñas:</strong> <span id="total-resenas">0</span></p>
+        
+        <!-- Distribución de valoraciones -->
+        <div>
+            <p>⭐⭐⭐⭐⭐: <span id="estrella-5">0</span></p>
+            <p>⭐⭐⭐⭐: <span id="estrella-4">0</span></p>
+            <p>⭐⭐⭐: <span id="estrella-3">0</span></p>
+            <p>⭐⭐: <span id="estrella-2">0</span></p>
+            <p>⭐: <span id="estrella-1">0</span></p>
+        </div>
+
+        <!-- Formulario para escribir reseñas -->
+        <form id="form-reseñas">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+            
+            <label for="valoracion">Valoración:</label>
+            <select id="valoracion">
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+                <option value="2">★★☆☆☆</option>
+                <option value="1">★☆☆☆☆</option>
+            </select>
+            
+            <label for="comentario">Reseña (0-500 caracteres):</label>
+            <textarea id="comentario" maxlength="500" required></textarea>
+            <p id="contador">0 / 500 caracteres</p>
+            
+            <button type="submit">Enviar Reseña</button>
+        </form>
+        
+        <!-- Sección donde se mostrarán las reseñas -->
+        <div id="reseñas"></div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 GameVault. Todos los derechos reservados.</p>
+        <p>
+            <a href="mailto:contacto@gamevault.com">Contacto</a> |
+            <a href="terminos-condiciones.html">Términos y condiciones</a> |
+            <a href="privacidad.html">Política de privacidad</a>
+        </p>
+    </footer>
+
+    <script src="js/Reseñas.js"></script>
+</body>
+</html>

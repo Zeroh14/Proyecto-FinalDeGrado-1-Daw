@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Detalles del juego seleccionado en GameVault.">
+    <meta name="keywords" content="GameVault, juegos digitales, detalles, reseñas">
+    
+    <title>Detalles del Juego</title>
+    
+    <link rel="stylesheet" href="css/juegos-fisicos.css">
+    <script src="js/verificar.js"></script>
+</head>
+<body>
+    <header>
+        <h1 id="titulo-juego">GameVault </h1>
+    </header>
+    <nav aria-label="Navegacion Principal">
+        <a href="index.html">Inicio</a>
+        <a href="juegos.html">Juegos</a>
+        <a href="monedas-virtuales.html">Monedas Virtuales</a>
+        <a href="contenido-adicional.html">Contenido Adicional</a>
+    </nav>
+    <section>
+        <img id="imagen-juego" src="Fotos/sniper.jpg" class="game-img" alt="Imagen del juego">
+        
+        <div id="descripcion-juego">
+            <h2>Descripción del Juego</h2>
+            <p><strong>Sniper Elite Resistance</strong>: La aclamada franquicia Sniper Elite regresa con un nuevo agente principal. Infíltrate en la Francia ocupada y lucha junto a la Resistencia francesa para impedir que los nazis desarrollen una nueva y pérfida arma milagrosa que podría cambiar el curso de la guerra. </p>
+            
+            <h3>Características del Juego:</h3>
+            <ul>
+                <li><strong>Año de lanzamiento:</strong> 28 de enero de 2025</li>
+                <li><strong>Género:</strong> Shooter, Aventura</li>
+                <li><strong>Desarrollador:</strong> Rebellion Developments, Wushu Studios</li>
+                <li><strong>Plataforma:</strong> PC, PS5 , PS4 , Xbox Series X/S , Xbox One</li>
+            </ul>
+            
+            <h3>Precio:</h3>
+            <p><span id="precio-juego">$60.00</span></p>
+            <a href="formulario-compra.html" class="comprar-btn">Comprar Ahora</a>
+        </div>
+    </section>
+    
+    
+    
+    <section>
+        <h2>Reseñas de Usuarios</h2>
+        <p><strong>Valoración promedio:</strong> <span id="promedio">0.0</span></p>
+        <p><strong>Total de reseñas:</strong> <span id="total-resenas">0</span></p>
+        
+        <!-- Distribución de valoraciones -->
+        <div>
+            <p>⭐⭐⭐⭐⭐: <span id="estrella-5">0</span></p>
+            <p>⭐⭐⭐⭐: <span id="estrella-4">0</span></p>
+            <p>⭐⭐⭐: <span id="estrella-3">0</span></p>
+            <p>⭐⭐: <span id="estrella-2">0</span></p>
+            <p>⭐: <span id="estrella-1">0</span></p>
+        </div>
+
+        <!-- Formulario para escribir reseñas -->
+        <form id="form-reseñas">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+            
+            <label for="valoracion">Valoración:</label>
+            <select id="valoracion">
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+                <option value="2">★★☆☆☆</option>
+                <option value="1">★☆☆☆☆</option>
+            </select>
+            
+            <label for="comentario">Reseña (0-500 caracteres):</label>
+            <textarea id="comentario" maxlength="500" required></textarea>
+            <p id="contador">0 / 500 caracteres</p>
+            
+            <button type="submit">Enviar Reseña</button>
+        </form>
+        
+        <!-- Sección donde se mostrarán las reseñas -->
+        <div id="reseñas"></div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 GameVault. Todos los derechos reservados.</p>
+        <p>
+            <a href="mailto:contacto@gamevault.com">Contacto</a> |
+            <a href="terminos-condiciones.html">Términos y condiciones</a> |
+            <a href="privacidad.html">Política de privacidad</a>
+        </p>
+    </footer>
+
+    <script src="js/Reseñas.js"></script>
+</body>
+</html>
+
+</body>
+</html>

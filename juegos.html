@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Explora la tienda en línea de GameVault, tu lugar para juegos físicos en diversas plataformas.">
+    <meta name="keywords" content="GameVault, juegos físicos, ofertas, novedades">
+    
+    <title>Juegos Físicos - GameVault</title>
+    <link rel="stylesheet" href="css/juegos.css">
+</head>
+<body>
+    <header>
+        <h1>Juegos Físicos</h1>
+    </header>
+    <nav aria-label="Navegación Principal">
+        <a href="index.html">Inicio</a>
+        <a href="monedas-virtuales.html">Monedas Virtuales</a>
+        <a href="contenido-adicional.html">Contenido Adicional</a>
+    </nav>
+    
+    <section>
+        <h2>Ofertas en Juegos Físicos</h2>
+        <p>Aprovecha las mejores ofertas en juegos físicos con descuentos exclusivos.</p>
+        <div id="ofertas-container">
+            <button onclick="cambiarJuego(-1, 'ofertas')">&#9665;</button>
+            <div id="ofertas">
+                <div class="juego" id="oferta-0">
+                    <img src="Fotos/The last of us.jpg" class="game-img" alt="The Last of us">
+                    <div class="info">
+                        <strong>The Last of Us</strong> - 70% de descuento <br>
+                        <a href="The last of us.html" class="comprar-btn">Detalles</a>
+                    </div>
+                </div>
+                <div class="juego" id="oferta-1" style="display: none;">
+                    <img src="Fotos/elden.jpg" class="game-img" alt="Elden Ring">
+                    <div class="info">
+                        <strong>Elden Ring</strong> - 30% de descuento <br>
+                        <a href="Elden ring.html" class="comprar-btn">Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <button onclick="cambiarJuego(1, 'ofertas')">&#9655;</button>
+        </div>
+    </section>
+    
+    <section>
+        <h2>Novedades de la Semana</h2>
+        <p>Descubre los últimos lanzamientos en juegos físicos.</p>
+        <div id="novedades-container">
+            <button onclick="cambiarJuego(-1, 'novedades')">&#9665;</button>
+            <div id="novedades">
+                <div class="juego" id="novedad-0">
+                    <img src="Fotos/avowed.webp" class="game-img" alt="Avowed">
+                    <div class="info">
+                        <strong>Avowed</strong> - RPG de fantasía en primera persona de Obsidian Entertainment. <br>
+                        <a href="avowed.html" class="comprar-btn">Detalles</a>
+                    </div>
+                </div>
+                <div class="juego" id="novedad-1" style="display: none;">
+                    <img src="Fotos/monster.jpg" class="game-img" alt="Monster Hunter Wilds">
+                    <div class="info">
+                        <strong>Monster Hunter Wilds</strong> - Juego de rol de acción de Capcom. <br>
+                        <a href="Monster hunter.html" class="comprar-btn">Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <button onclick="cambiarJuego(1, 'novedades')">&#9655;</button>
+        </div>
+    </section>
+    <div class="logout">
+        <button onclick="logout()">Cerrar sesión</button>
+    </div>
+    <footer>
+        <p>&copy; 2025 GameVault. Todos los derechos reservados.</p>
+        <p>
+            <a href="mailto:contacto@gamevault.com">Contacto</a> |
+            <a href="terminos-condiciones.html">Términos y condiciones</a> |
+            <a href="privacidad.html">Política de privacidad</a>
+        </p>
+    </footer>
+
+    <script src="js/Flecha.js" defer></script>
+    <script src="js/verificar.js"></script>
+</body>
+</html>

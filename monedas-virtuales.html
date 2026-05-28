@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenido Adicional - GameVault</title>
+    <link rel="stylesheet" href="css/juegos.css">
+    <link rel="stylesheet" href="css/monedas.css">
+    <script src="js/verificar.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Monedas Virtuales</h1>
+    </header>
+    <nav aria-label="Navegacion Principal">
+        <a href="index.html">Inicio</a>
+        <a href="juegos.html">Juegos</a>
+        <a href="contenido-adicional.html">Contenido Adicional</a>
+    </nav>
+    <main>
+        <p>Compra monedas virtuales para tus juegos favoritos.</p>
+
+        <!-- Sección de Monedas Virtuales -->
+        <section class="monedas-container">
+            <div class="juego">
+                <h2>Fortnite</h2>
+                <div class="moneda" onclick="mostrarFormulario('Pavos', '1,000 Pavos', '$9.99')">
+                    <a href="formulario-compra.html">
+                        <h3>Pavos</h3>
+                        <p>1,000 Pavos</p>
+                        <p>$9.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('Pavos', '2,800 Pavos', '$24.99')">
+                    <a href="formulario-compra.html">
+                        <h3>Pavos</h3>
+                        <p>2,800 Pavos</p>
+                        <p>$24.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('Pavos', '5,000 Pavos', '$39.99')">
+                    <a href="formulario-compra.html">
+                        <h3>Pavos</h3>
+                        <p>5,000 Pavos</p>
+                        <p>$39.99</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="juego">
+                <h2>Call of Duty</h2>
+                <div class="moneda" onclick="mostrarFormulario('COD Points', '1,100 COD Points', '$9.99')">
+                    <a href="formulario-compra.html">
+                        <h3>COD Points</h3>
+                        <p>1,100 COD Points</p>
+                        <p>$9.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('COD Points', '2,400 COD Points', '$19.99')">
+                    <a href="formulario-compra.html">
+                        <h3>COD Points</h3>
+                        <p>2,400 COD Points</p>
+                        <p>$19.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('COD Points', '5,000 COD Points', '$39.99')">
+                    <a href="formulario-compra.html">
+                        <h3>COD Points</h3>
+                        <p>5,000 COD Points</p>
+                        <p>$39.99</p>
+                    </a>    
+                </div>
+            </div>
+
+            <div class="juego">
+                <h2>FIFA</h2>
+                <div class="moneda" onclick="mostrarFormulario('FIFA Points', '500 FIFA Points', '$4.99')">
+                    <a href="formulario-compra.html">
+                        <h3>FIFA Points</h3>
+                        <p>500 FIFA Points</p>
+                        <p>$4.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('FIFA Points', '1,200 FIFA Points', '$9.99')">
+                    <a href="formulario-compra.html">
+                        <h3>FIFA Points</h3>
+                        <p>1,200 FIFA Points</p>
+                        <p>$9.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('FIFA Points', '2,200 FIFA Points', '$19.99')">
+                    <a href="formulario-compra.html">
+                        <h3>FIFA Points</h3>
+                        <p>2,200 FIFA Points</p>
+                        <p>$19.99</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="juego">
+                <h2>League of Legends</h2>
+                <div class="moneda" onclick="mostrarFormulario('Riot Points', '1,000 Riot Points', '$10.00')">
+                    <a href="formulario-compra.html">
+                        <h3>Riot Points</h3>
+                        <p>1,000 Riot Points</p>
+                        <p>$10.00</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('Riot Points', '2,500 Riot Points', '$24.99')">
+                    <a href="formulario-compra.html">
+                        <h3>Riot Points</h3>
+                        <p>2,500 Riot Points</p>
+                        <p>$24.99</p>
+                    </a>
+                </div>
+                <div class="moneda" onclick="mostrarFormulario('Riot Points', '5,000 Riot Points', '$49.99')">
+                    <a href="formulario-compra.html">
+                        <h3>Riot Points</h3>
+                        <p>5,000 Riot Points</p>
+                        <p>$49.99</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+     <div class="logout">
+        <button onclick="logout()">Cerrar sesión</button>
+    </div>
+    <footer>
+        
+        <p>&copy; 2025 GameVault. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

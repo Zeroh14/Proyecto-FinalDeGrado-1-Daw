@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de compra y pago en GameVault">
+    <title>Compra y Pago - GameVault</title>
+    <link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Compra en GameVault</h1>
+
+        <!-- Formulario de Compra -->
+        <form id="purchase-form">
+            <h2>Datos del Usuario</h2>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" required>
+
+            <label for="Provincia">Provincia:</label>
+            <input type="text" id="Provincia" name="Provincia" required>
+
+            <label for="Localidad">Localidad:</label>
+            <input type="text" id="Localidad" name="Localidad" required>
+
+            <label for="Codigo">Código Postal:</label>
+            <input type="text" id="Codigo" name="Codigo" required>
+
+            <label for="direccion">Dirección:</label>
+            <input type="text" id="direccion" name="direccion" required>
+
+            <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required min="1900-01-01" max="2007-12-31">
+            
+            <h2>Formulario de Pago</h2>
+            <!-- Formulario de Pago -->
+            <label for="card-number">Número de Tarjeta</label>
+            <input type="text" id="card-number" name="card-number" placeholder="#### #### #### ####" required maxlength="19" oninput="formatCardNumber(event)">
+
+            <label for="cardholder-name">Nombre del Titular</label>
+            <input type="text" id="cardholder-name" name="cardholder-name" placeholder="Nombre del Titular" required>
+
+            <label for="expiration-date">Fecha de Expiración</label>
+            <input type="text" id="expiration-date" name="expiration-date" placeholder="MM/AA" required maxlength="5" oninput="formatExpirationDate(event)">
+
+            <label for="cvv">Código de Seguridad (CVV)</label>
+            <input type="text" id="cvv" name="cvv" placeholder="CVV" required maxlength="3">
+
+            <div class="submit-container">
+                <button type="submit" class="submit-btn">Realizar Compra</button>
+            </div>
+        </form>
+
+        <div id="error-message" class="error-message" style="display: none;">Por favor, asegúrate de que todos los campos estén correctamente llenados.</div>
+    </div>
+    <script src="js/formulario-completo.js"></script>
+</body>
+</html>
+
+
+
+

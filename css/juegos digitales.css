@@ -1,0 +1,73 @@
+#descripcion-juego {
+    margin-top: 20px;  /* Añade espacio arriba */
+    margin-bottom: 20px;  /* Añade espacio abajo */
+    padding: 15px;  /* Añade espacio dentro del contenedor */
+    background-color: #f4f4f4;  /* Fondo gris claro para mejorar la visibilidad */
+    border-radius: 8px;  /* Bordes redondeados */
+    line-height: 1.6;  /* Aumenta la altura de línea para mejorar la legibilidad */
+    font-size: 1.1rem;  /* Un poco más grande para mayor comodidad al leer */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Agrega una sombra suave */
+    max-width: 90%;  /* Limita el ancho del texto a un 90% del contenedor */
+    margin-left: auto;  /* Centra el contenedor horizontalmente */
+    margin-right: auto;  /* Centra el contenedor horizontalmente */
+}
+
+/* Añadir márgenes a la imagen para que no esté pegada al borde */
+#imagen-juego {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: block;
+    max-width: 20%; /* Cambia el tamaño de la imagen a un 60% del contenedor */
+    height: auto; /* Mantener proporción de la imagen */
+    margin-left: auto;  /* Centra la imagen horizontalmente */
+    margin-right: auto; /* Centra la imagen horizontalmente */
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+nav {
+    margin: 20px 0;
+    text-align: center;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #007BFF;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #777;
+}
+.comprar-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.comprar-btn:hover {
+    background-color: #0056b3;
+}

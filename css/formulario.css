@@ -1,0 +1,85 @@
+/* Estilo general */
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('../Fotos/juegos.webp') no-repeat center center fixed; 
+    background-size: cover;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px; /* Ancho máximo para que no sea tan grande */
+    background: rgba(42, 71, 94, 0.8); /* Fondo translúcido para resaltar sobre la imagen */
+    padding: 30px;
+    border-radius: 15px;
+    margin: 50px auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+    color: #66c0f4;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Estilo para los labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+/* Estilo para los inputs */
+input[type="text"], input[type="date"], input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f4f7fb;
+    font-size: 1em;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="date"]:focus, input[type="email"]:focus {
+    background-color: #e0f0f9;
+    outline: none;
+    border: 2px solid #66c0f4;
+}
+
+/* Estilo para el botón de envío */
+.submit-btn {
+    background-color: #66c0f4;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #549dc7;
+}
+
+/* Estilo para el mensaje de error (si lo necesitas) */
+.error-message {
+    margin-top: 20px;
+    color: red;
+    font-size: 1.1em;
+}
+
+
